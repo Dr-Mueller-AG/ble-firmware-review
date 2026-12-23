@@ -26,7 +26,7 @@ primitives are out. The skill draws the line and states the both-ends rule in fu
 ## Install
 
 ```
-/plugin marketplace add muealexi/ble-firmware-review
+/plugin marketplace add Dr-Mueller-AG/ble-firmware-review
 /plugin install ble-firmware-review@ble-firmware-review
 ```
 
